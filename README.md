@@ -37,13 +37,16 @@ There is further information about the family of these devices in the [README of
 The clarity of the captured images can be improved by removing the clear plastic overlay film covering the LEDs and camera lens on the Dental Camera device, although the the instructions accompanying the device do not appear mention the presence of the film.<br>
 <img src="image/plastic_film.jpg" alt="Plastic film covering the lens and LEDs" width="320px"/>
 
+The device's MJPEG stream comprises 1280 x 720 pixel images at a rate of approximately 30 FPS.
+
 ## Usage (Microsoft Windows)
 
 - Clone https://github.com/mcmhsieh/ANESOK-401-frame-recorder.git or download a copy of the repository
 - Install Python 3.11
 - Create a virtual environment and activate it
 - Install Python Poetry and use it to install the dependencies specified in [poetry.lock](poetry.lock)
-- Power on the Dental Camera device and set the LED brightness to the dimmest setting
+- Power on the Dental Camera device
+  - Set its LED brightness to the dimmest setting to reduce amount of overexposure at close proximity (causing undesirable pixel value saturation and clipping)
 - Connect to the Dental Camera device's WiFi ("ANESOK-401-*xxxx*")
   - Optionally set the WiFi connection as a private connection
   - Either manually add a system firewall inbound permission rule for python.exe, or add it when e.g. Windows Defender Firewall automatically prompts with a popup dialog during the first-time startup of the frame recorder utility
