@@ -44,7 +44,7 @@ The device's MJPEG stream comprises 1280 x 720 pixel images at a rate of approxi
 - Clone https://github.com/mcmhsieh/ANESOK-401-frame-recorder.git or download a copy of the repository
 - Install Python 3.11
 - Create a virtual environment and activate it
-- Install Python Poetry and use it to install the dependencies specified in [poetry.lock](poetry.lock)
+- Install Python Poetry 1.8.3 and use it to install the dependencies specified in [poetry.lock](poetry.lock)
 - Power on the Dental Camera device
   - Set its LED brightness to the dimmest setting to reduce amount of overexposure at close proximity (causing undesirable pixel value saturation and clipping)
 - Connect to the Dental Camera device's WiFi ("ANESOK-401-*xxxx*")
